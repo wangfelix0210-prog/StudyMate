@@ -12,7 +12,7 @@ export default function CaseStudy() {
   return <div className="case-page">
     <header className="case-header wrap">
       <a href="/" className="brand"><span className="brand-icon"><BookOpen size={22}/></span>StudyMate<span className="brand-dot">.</span></a>
-      <nav aria-label="Case study navigation"><a href="#approach">Approach</a><a href="#prototype">Prototype</a><a href="#measurement">Measurement</a></nav>
+      <nav aria-label="Case study navigation"><a href="#approach">Approach</a><a href="#prototype">Prototype</a><a href="#measurement">Measurement</a><a href="https://github.com/wangfelix0210-prog/StudyMate" target="_blank" rel="noreferrer">Open source</a></nav>
       <a className="case-header-link" href="/">Explore the product <ArrowUpRight size={17}/></a>
     </header>
 
@@ -35,6 +35,6 @@ export default function CaseStudy() {
       <section className="wrap case-explore" id="explore"><p className="case-label">EXPLORE THE WORK</p><h2>Four ways to inspect the project.</h2><div className="case-explore-grid"><a href="/demo"><span>01 / PRODUCT</span><strong>Interactive student journey</strong><p>Course and time filters, personal profile, demo chat and study booking.</p><b>Try the demo ↗</b></a><a href="/logic"><span>02 / LOGIC</span><strong>Rules and exceptions</strong><p>Matching criteria, priorities, safety decisions and what happens when a match fails.</p><b>Read the logic ↗</b></a><a href="/analytics"><span>03 / MEASUREMENT</span><strong>Operations dashboard</strong><p>Registration, mutual match, booking and retention with clearly marked sample data.</p><b>Open dashboard ↗</b></a><a href="/docs"><span>04 / DOCUMENTS</span><strong>Product brief</strong><p>PRD, alternative solutions, priorities, roadmap and core metrics.</p><b>Read documents ↗</b></a></div></section>
       <section className="case-next"><div className="wrap case-next-grid"><div><p className="case-label">05 / NEXT ITERATION</p><h2>Start with a few courses. Learn what stops a real meetup.</h2></div><div><p>Recruit through selected course groups and student societies. Review whether requests can be paired, ask both students to opt in before sharing contact details, then track attendance and reasons a session did not happen. Only expand after those steps work consistently.</p><p className="case-signoff">Project contribution by Jiazheng Wang · UNSW Sydney</p><a href="/">Explore the student site <Mail size={17}/></a></div></div></section>
     </main>
-    <footer className="case-footer wrap"><a href="/">StudyMate student experience</a><span>Independent student project. Not an official UNSW service.</span></footer>
+    <footer className="case-footer wrap"><a href="/">StudyMate student experience</a><a href="https://github.com/wangfelix0210-prog/StudyMate" target="_blank" rel="noreferrer">Fork the source &amp; demo data</a><span>Independent student project. Not an official UNSW service.</span></footer>
   </div>;
 }
