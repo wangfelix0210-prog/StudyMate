@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1794199519497,
+      "tag": "0000_melodic_albert_cleary",
+      "breakpoints": true
+    }
+  ]
+}
