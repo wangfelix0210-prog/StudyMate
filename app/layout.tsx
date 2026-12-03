@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import LocaleSwitch from "./locale-switch";
 
 export const metadata: Metadata = {
   title: "StudyMate — Study better, together",
@@ -17,7 +18,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">{children}<LocaleSwitch /></body>
     </html>
   );
 }

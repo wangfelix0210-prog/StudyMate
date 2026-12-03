@@ -28,7 +28,7 @@ The local site uses the Cloudflare/Vinext development setup. Apply the migration
 3. Set the production runtime variable `STUDYMATE_ADMIN_EMAIL` to your own ChatGPT account email. Without it, `/admin` denies access. For local preview, use a local `.dev.vars` file; it is ignored by Git.
 4. Build and publish through your own Sites account. Hosting, database, and identity settings belong to the fork's owner.
 
-The public `/analytics` and `/analytics/records` pages are demonstration data; `/admin` reads actual saved requests only for the configured owner. Sharing source does **not** give contributors access to the live site's administration or real user records.
+The site defaults to English. The fixed `中文` button changes the visible page to Chinese and `English` switches it back; saved form values remain unchanged. The public `/analytics` and `/analytics/records` pages are demonstration data; `/admin` reads actual saved requests only for the configured owner. Sharing source does **not** give contributors access to the live site's administration or real user records.
 
 ## Project structure
 

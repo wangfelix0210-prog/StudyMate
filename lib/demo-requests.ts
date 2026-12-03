@@ -15,5 +15,6 @@ export type DemoRequest = {
 
 // Public fictional fixtures. They never enter the real request database.
 export function makeDemoRequests(): DemoRequest[] {
-  return records.map((row) => ({ ...row }));
+  const status:Record<string,string>={'待匹配':'Pending','已匹配':'Matched','已预约':'Booked','已到场':'Attended'};
+  return records.map((row) => ({ ...row, name:row.name.replace('演示学生','Sample student'), status:status[row.status]||row.status }));
 }
